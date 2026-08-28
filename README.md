@@ -37,7 +37,7 @@ Compatible with **macOS 12.0 Monterey**, **macOS 13.0 Ventura**, **macOS 14.0 So
 Double click `SoundCraft.app` in Finder or run in Terminal:
 
 ```bash
-open /Users/chachanurholis/Workdspaces/AI/SoundCraft/SoundCraft.app
+open SoundCraft.app
 ```
 
 ---
@@ -47,7 +47,6 @@ open /Users/chachanurholis/Workdspaces/AI/SoundCraft/SoundCraft.app
 To compile from source using native macOS tools (`swiftc`):
 
 ```bash
-cd /Users/chachanurholis/Workdspaces/AI/SoundCraft
 ./build.sh
 ```
 
